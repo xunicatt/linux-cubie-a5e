@@ -259,6 +259,10 @@ endif
 objtree		:= .
 VPATH		:= $(srctree)
 
+export BSP_TOP ?= bsp/
+export LICHEE_KERN_DIR := $(abs_srctree)
+export KERNEL_SRC := $(abs_srctree)
+
 export building_out_of_srctree srctree objtree VPATH
 
 # To make sure we do not include .config for any of the *config targets

@@ -167,8 +167,5 @@ x509.genkey
 # Documentation toolchain
 sphinx_*/
 
-# Independent BSP repo (Symlinks)
-bsp
-
 # Rust analyzer configuration
 /rust-project.json
